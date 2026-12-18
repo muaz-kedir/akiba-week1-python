@@ -2,7 +2,7 @@
 
 ## Student Information
 - **Name:** Muaz Kedir
-- **GitHub Username:** muazkedir
+- **GitHub Username:** muaz-kedir
 - **Bootcamp:** Akiba Technologies
 - **Week:** 1
 
